@@ -32,11 +32,11 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-        working-directory: ./self_web
+        working-directory: ./
 
       - name: Build
         run: npm run build
-        working-directory: ./self_web
+        working-directory: ./
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
@@ -44,7 +44,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "./self_web/dist"
+          path: "./dist"
 
   deploy:
     environment:
